@@ -60,6 +60,7 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
     }
+    //updated
     private MappedByteBuffer loadModelFile() throws IOException {
         AssetFileDescriptor fileDescriptor = getAssets().openFd("double_model.tflite");
         FileInputStream inputStream = new FileInputStream(fileDescriptor.getFileDescriptor());
